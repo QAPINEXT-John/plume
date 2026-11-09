@@ -1,13 +1,13 @@
 {
-  "code": 11,
-  "version": "2.8",
-  "notes": "Choix du modèle d’IA : liste des modèles proposés et de ceux de ton compte. Mises à jour Windows plus sûres.",
-  "date": "2026-10-20",
+  "code": 12,
+  "version": "2.9",
+  "notes": "Écriture corrigée : la page ne revient plus au début, l’écriture attachée rapide n’est plus effacée, la paume ne fait plus bouger la page.",
+  "date": "2026-11-09",
   "android": {
     "apk": "https://raw.githubusercontent.com/QAPINEXT-John/plume/main/releases/Plume.apk"
   },
   "windows": {
-    "setup": "https://raw.githubusercontent.com/QAPINEXT-John/plume/main/win/Plume-Setup-2.8.0.exe",
+    "setup": "https://raw.githubusercontent.com/QAPINEXT-John/plume/main/win/Plume-Setup-2.9.0.exe",
     "portable": "https://raw.githubusercontent.com/QAPINEXT-John/plume/main/releases/Plume-portable.exe"
   }
 }

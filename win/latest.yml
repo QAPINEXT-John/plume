@@ -1,8 +1,8 @@
-version: 2.8.0
+version: 2.9.0
 files:
-  - url: Plume-Setup-2.8.0.exe
-    sha512: vOz+KBXhSnacj2q+KoWb7mFbwZSuGA6VbZctB7TN9zJ1X6h8zq7Bm4WrtKea05thmaqrE3K0XKOrA9PaR+HN1Q==
-    size: 82827149
-path: Plume-Setup-2.8.0.exe
-sha512: vOz+KBXhSnacj2q+KoWb7mFbwZSuGA6VbZctB7TN9zJ1X6h8zq7Bm4WrtKea05thmaqrE3K0XKOrA9PaR+HN1Q==
-releaseDate: '2026-10-20T00:27:53.699Z'
+  - url: Plume-Setup-2.9.0.exe
+    sha512: Abvn54kcyn4riIh7layFYW3viqUJeNFe/4CXPLUeZHM2v9GbmNNB25Vj3S4HLNNwx3Z7euB74K87GHchtJC/uA==
+    size: 82827817
+path: Plume-Setup-2.9.0.exe
+sha512: Abvn54kcyn4riIh7layFYW3viqUJeNFe/4CXPLUeZHM2v9GbmNNB25Vj3S4HLNNwx3Z7euB74K87GHchtJC/uA==
+releaseDate: '2026-11-09T19:59:25.363Z'
