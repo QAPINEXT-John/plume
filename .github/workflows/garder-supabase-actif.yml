@@ -1,0 +1,26 @@
+# Empêche le projet Supabase gratuit de Plume de se mettre en pause
+# (Supabase met en pause un projet gratuit sans activité pendant 7 jours).
+name: Garder les comptes Plume actifs
+
+on:
+  schedule:
+    - cron: "17 6 */3 * *"   # tous les 3 jours, vers 7 h (heure de Paris)
+  workflow_dispatch: {}       # bouton « Run workflow » pour le lancer à la main
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Contacter la base de données Plume
+        env:
+          SB_URL: https://rqjridyphgumrrxhsaxk.supabase.co
+          # Clé publique (« publishable ») déjà présente dans l'application : elle ne donne accès à aucune note.
+          SB_KEY: sb_publishable_ZdtcD-tg_fytSGFn7EW-Zg_8r0EXEyx
+        run: |
+          code=$(curl -s -o /dev/null -w "%{http_code}" "$SB_URL/rest/v1/notebooks?select=id&limit=1" -H "apikey: $SB_KEY" -H "Authorization: Bearer $SB_KEY")
+          echo "Réponse de la base : $code"
+          curl -s -o /dev/null -w "Réponse de l'authentification : %{http_code}\n" "$SB_URL/auth/v1/health" -H "apikey: $SB_KEY"
+          if [ "$code" != "200" ]; then
+            echo "::error::La base Plume ne répond pas ($code). Le projet est peut-être en pause : va sur supabase.com/dashboard ▸ plume ▸ Restore project."
+            exit 1
+          fi
