@@ -1,13 +1,13 @@
 {
-  "code": 12,
-  "version": "2.9",
-  "notes": "Écriture corrigée : la page ne revient plus au début, l’écriture attachée rapide n’est plus effacée, la paume ne fait plus bouger la page.",
-  "date": "2026-11-09",
+  "code": 13,
+  "version": "3.0",
+  "notes": "Un seul espace de carnets : connecté ou non, tu retrouves les mêmes, et une déconnexion ne cache plus rien. Android : la nouvelle Plume s’installe à côté de l’ancienne ; connecte-toi, vérifie tes carnets, puis désinstalle l’ancienne.",
+  "date": "2026-12-18",
   "android": {
     "apk": "https://raw.githubusercontent.com/QAPINEXT-John/plume/main/releases/Plume.apk"
   },
   "windows": {
-    "setup": "https://raw.githubusercontent.com/QAPINEXT-John/plume/main/win/Plume-Setup-2.9.0.exe",
+    "setup": "https://raw.githubusercontent.com/QAPINEXT-John/plume/main/win/Plume-Setup-3.0.0.exe",
     "portable": "https://raw.githubusercontent.com/QAPINEXT-John/plume/main/releases/Plume-portable.exe"
   }
 }

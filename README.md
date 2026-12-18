@@ -4,12 +4,12 @@
 
 Prise de notes manuscrites façon GoodNotes : carnets, PDF annotables, tableaux blancs, documents texte, audio synchronisé, comptes et synchronisation entre appareils. Fonctionne hors connexion.
 
-**Version actuelle : 2.9** — Écriture corrigée : la page ne revient plus au début, l’écriture attachée rapide n’est plus effacée, la paume ne fait plus bouger la page.
+**Version actuelle : 3.0** — Un seul espace de carnets : connecté ou non, tu retrouves les mêmes, et une déconnexion ne cache plus rien. Android : la nouvelle Plume s’installe à côté de l’ancienne ; connecte-toi, vérifie tes carnets, puis désinstalle l’ancienne.
 
 | Appareil | Téléchargement |
 |---|---|
 | Android | [Plume.apk](releases/Plume.apk?raw=1) |
-| Windows (installateur) | [Plume-Setup.exe](win/Plume-Setup-2.9.0.exe?raw=1) |
+| Windows (installateur) | [Plume-Setup.exe](win/Plume-Setup-3.0.0.exe?raw=1) |
 | Windows (portable, sans installation) | [Plume-portable.exe](releases/Plume-portable.exe?raw=1) |
 
 Une nouvelle version s'installe par-dessus l'ancienne : les notes sont conservées. L'appli prévient quand une nouvelle version sort.
